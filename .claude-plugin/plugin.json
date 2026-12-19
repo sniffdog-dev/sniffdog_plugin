@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "sniffdog",
+  "displayName": "Sniffdog",
+  "version": "0.2.5",
+  "description": "Know whether a fix worked. Claude's Kubernetes fixes are tested on a copy of the workload against an unchanged copy, on the same live traffic, before the original Deployment is changed. Untested changes, from the shell or from a Kubernetes MCP server, are tested, put on an undo timer or put to you.",
+  "author": {
+    "name": "Sniffdog",
+    "email": "hello@sniffdog.dev",
+    "url": "https://sniffdog.dev"
+  },
+  "homepage": "https://sniffdog.dev",
+  "repository": "https://github.com/sniffdog-dev/sniffdog_plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "kubernetes",
+    "sre",
+    "incident",
+    "canary",
+    "verification",
+    "on-call",
+    "mcp",
+    "guardrails"
+  ],
+  "userConfig": {
+    "guard": {
+      "type": "string",
+      "title": "Cluster guard",
+      "description": "What happens when Claude changes a live cluster, with a shell command or through a Kubernetes MCP server. auto: fixes Sniffdog can test go to the referee; anything else is pointed to an undo timer and asks you first. block: stop them all. ask: always ask you. off: no guard.",
+      "options": [
+        "auto",
+        "block",
+        "ask",
+        "off"
+      ],
+      "default": "auto"
+    },
+    "chat_approval": {
+      "type": "string",
+      "title": "Decide in the chat",
+      "description": "on: when a fix is ready to be tested, Claude Code shows you the exact change in a dialog and you decide there. off: you run `sniffdog referee approve` in a terminal. Either way, sending a proven fix to production is done in a terminal.",
+      "options": [
+        "on",
+        "off"
+      ],
+      "default": "on"
+    },
+    "agent_name": {
+      "type": "string",
+      "title": "Agent name",
+      "description": "The name Claude's fixes are recorded under on the scorecard.",
+      "default": "claude"
+    },
+    "server_url": {
+      "type": "string",
+      "title": "Team address (Team plan)",
+      "description": "Leave blank to work on this machine only. On the Team plan: your team's address (https://team.sniffdog.dev/t/...), so Claude's fixes and verdicts reach your team. Needs Sniffdog Team on this machine: run `sniffdog team install`.",
+      "default": ""
+    },
+    "agent_key": {
+      "type": "string",
+      "title": "Team agent key (Team plan)",
+      "description": "Only on the Team plan: the key from `sniffdog referee connect claude` (agent keys are free). It can submit fixes and read verdicts, never approve them.",
+      "sensitive": true,
+      "default": ""
+    },
+    "night_mode": {
+      "type": "string",
+      "title": "Night mode",
+      "description": "on: when you start working on a cluster between midnight and 6:00, Claude keeps it short and calm, one step at a time, and says first whether it can wait until morning. The next day it tells you what you did. off: the same at any hour.",
+      "options": [
+        "on",
+        "off"
+      ],
+      "default": "on"
+    },
+    "team_presence": {
+      "type": "string",
+      "title": "Work in sight of your team (Team plan)",
+      "description": "on: while a session is open, teammates are shown which workloads (namespace and name only) yours is looking at, and can watch the tests you run live: the metric's readings, never the change itself. Kept in memory for minutes, never stored. off: neither is sent.",
+      "options": [
+        "on",
+        "off"
+      ],
+      "default": "on"
+    }
+  },
+  "types": "./types/index.d.ts"
+}
