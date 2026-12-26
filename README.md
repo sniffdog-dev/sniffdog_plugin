@@ -181,11 +181,11 @@ Change them with `/plugin`, then sniffdog, then configure.
 
 ## Privacy
 
-Without the Team plan, no names, logs or code from your cluster are sent to us. Claude Code's model provider receives the
+Without Personal or Team, no names, logs or code from your cluster are sent to us. Claude Code's model provider receives the
 conversation, as with anything you do in Claude Code. Sniffdog receives usage statistics (version, operating system, and counts of sessions, fixes and
 verdicts) and, for a tested fix, what was wrong, why, the kind of change and the verdict, in fixed words such as "out of memory". The CLI's first interactive run offers to register your email, which is optional (press Enter to skip).
 Set `SNIFFDOG_TELEMETRY=off` to stop all of it; registration is then not offered. `sniffdog unregister` deletes your
-email and this install's usage records. With the Team plan, your team's fix records are stored on the Team service.
+email and this install's usage records. On Personal and Team, your fix records are stored on our service.
 Details: [sniffdog.dev/privacy](https://sniffdog.dev/privacy).
 
 ## Other MCP clients
