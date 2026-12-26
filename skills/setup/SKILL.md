@@ -7,13 +7,12 @@ allowed-tools: Bash(sniffdog doctor --plugin), Bash(sniffdog --version)
 
 Run `sniffdog doctor --plugin` and tell the person what it found.
 
-- **The command isn't found.** Sniffdog isn't installed on this machine. Offer to install it with the
-  official installer, and run it only if the person says yes:
-  - macOS or Linux: `curl -fsSL https://sniffdog.dev/install.sh | sh`
-  - Windows (PowerShell): `irm https://sniffdog.dev/install.ps1 | iex`
+- **The command isn't found.** Sniffdog isn't installed here, and downloads are closed while the next version is finished. Tell the person, and
+  give them two options:
+  - Email hello@sniffdog.dev for early access.
+  - Use the free plugin in the meantime. It finds what's wrong but doesn't test fixes: `/plugin install sniffdog-check@sniffdog`.
 
-  It downloads the compiled build for this machine, checks its signature and its SHA-256, and installs it. The same
-  line updates an older one. Afterwards the person restarts Claude Code so the sniffdog tools load.
+  Don't look for Sniffdog anywhere else.
 - **A line starts with ✗.** That is something to fix, and the line under it says how. Relay it as it is.
   These are steps for the person (connecting `kubectl` to a cluster, logging in to their cloud,
   installing Prometheus), not for you to run.

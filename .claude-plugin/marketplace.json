@@ -1,16 +1,27 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "sniffdog",
-  "description": "Sniffdog's plugin for Claude Code: Kubernetes fixes tested against an unchanged copy before the Deployment changes.",
+  "description": "Find out what's wrong with your Kubernetes cluster, and test Claude's fixes before you ship them.",
   "owner": {
     "name": "Sniffdog",
     "email": "hello@sniffdog.dev"
   },
   "plugins": [
     {
+      "name": "sniffdog-check",
+      "source": "./check",
+      "description": "Ask Claude what's broken in your Kubernetes cluster and why. Free, open source and read-only.",
+      "category": "devops",
+      "tags": [
+        "kubernetes",
+        "sre",
+        "troubleshooting"
+      ]
+    },
+    {
       "name": "sniffdog",
       "source": "./",
-      "description": "Know whether a fix worked: Claude's Kubernetes fixes are tested against an unchanged copy before the Deployment changes.",
+      "description": "Test Claude's Kubernetes fixes on a copy of your service before you ship them. In early access.",
       "category": "devops",
       "tags": [
         "kubernetes",

@@ -1,22 +1,33 @@
 # Sniffdog for Claude Code
 
-Know whether a fix worked. When Claude fixes something in your Kubernetes cluster, Sniffdog tests the fix on a copy of
-the workload, next to an unchanged copy taking the same traffic, and tells you what it actually did. Both test copies
-take a share of live traffic while the test runs, so the copy with the fix serves real requests until the test ends or
-a guardrail stops it. A test on a copy leaves the original Deployment unchanged until you approve a proven fix. A
-change that can't be tried on a copy, such as to a Service or a ConfigMap, is applied when you approve it at a
-terminal, checked, and undone if it doesn't help.
+Ask Claude why your pods are crashing. Then check that its fix works before you ship it.
 
-## Get started free
+There are two plugins here.
 
-1. Install Sniffdog:
+## Free: check your cluster
 
-   ```
-   curl -fsSL https://sniffdog.dev/install.sh | sh     # macOS, Linux
-   irm https://sniffdog.dev/install.ps1 | iex         # Windows (PowerShell)
-   ```
+```
+/plugin marketplace add sniffdog-dev/sniffdog_plugin
+/plugin install sniffdog-check@sniffdog
+```
 
-   The installer checks the release signature and the SHA-256 checksum. Check with `sniffdog --version`.
+Ask Claude "what's wrong with my cluster?" You get what's broken, the likely cause and what to do next. It's read-only and open source, and you don't
+need an account. You do need [uv](https://docs.astral.sh/uv/) and git.
+
+[More about the free plugin](check/README.md)
+
+## Full Sniffdog: test the fix (early access)
+
+When Claude wants to fix something, Sniffdog tries the fix on a copy of your service first, next to an unchanged copy with the same traffic. You see
+whether it helped, and you decide if it ships.
+
+Downloads are closed while we finish the next version. To try it early, email hello@sniffdog.dev. If you already have Sniffdog, nothing changes for you.
+
+The rest of this page is about the full version.
+
+## Set it up
+
+1. Install Sniffdog with the link from your early access email.
 2. In Claude Code:
 
    ```
@@ -188,7 +199,9 @@ again until it is in; the test goes on by itself.
 
 ## Plans and license
 
-Free and open source under [Apache-2.0](LICENSE), with the source at
-[github.com/sniffdog-dev/SniffDog](https://github.com/sniffdog-dev/SniffDog). The Team plan is $199 a month or $1,990 a
+The plugins in this repository are [Apache-2.0](LICENSE), and so is the [free checker](https://github.com/sniffdog-dev/SniffDog). The next version of
+the full Sniffdog will be closed source. Versions up to 0.5.0 stay Apache-2.0.
+
+The Team plan is $199 a month or $1,990 a
 year for 10 people, $15 a month per extra person, with a 14-day free trial and no card. Subscriptions open 4 January
 2027. https://sniffdog.dev/pricing

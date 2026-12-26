@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "sniffdog-check",
+  "displayName": "Sniffdog Check",
+  "version": "0.1.0",
+  "description": "Ask Claude what's broken in your Kubernetes cluster and why. Free, open source and read-only.",
+  "author": {
+    "name": "Sniffdog",
+    "email": "hello@sniffdog.dev",
+    "url": "https://sniffdog.dev"
+  },
+  "homepage": "https://sniffdog.dev",
+  "repository": "https://github.com/sniffdog-dev/SniffDog",
+  "license": "Apache-2.0",
+  "keywords": [
+    "kubernetes",
+    "sre",
+    "troubleshooting",
+    "read-only",
+    "mcp"
+  ]
+}

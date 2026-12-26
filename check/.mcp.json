@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sniffdog-check": {
+      "command": "uvx",
+      "args": ["--python", "3.11", "--from", "git+https://github.com/sniffdog-dev/SniffDog", "sniffdog-check", "mcp"]
+    }
+  }
+}
