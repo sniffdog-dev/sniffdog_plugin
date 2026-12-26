@@ -21,7 +21,7 @@ need an account. You do need [uv](https://docs.astral.sh/uv/) and git.
 When Claude wants to fix something, Sniffdog tries the fix on a copy of your service first, next to an unchanged copy with the same traffic. You see
 whether it helped, and you decide if it ships.
 
-Downloads are closed while we finish the next version. To try it early, email hello@sniffdog.dev. If you already have Sniffdog, nothing changes for you.
+Downloads are closed while we finish the next version. To try it early, ask at [sniffdog.dev/early-access](https://sniffdog.dev/early-access). If you already have Sniffdog, nothing changes for you.
 
 The rest of this page is about the full version.
 
