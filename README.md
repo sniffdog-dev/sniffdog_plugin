@@ -21,13 +21,19 @@ need an account. You do need [uv](https://docs.astral.sh/uv/) and git.
 When Claude wants to fix something, Sniffdog tries the fix on a copy of your service first, next to an unchanged copy with the same traffic. You see
 whether it helped, and you decide if it ships.
 
-Downloads are closed while we finish the next version. To try it early, ask at [sniffdog.dev/early-access](https://sniffdog.dev/early-access). If you already have Sniffdog, nothing changes for you.
+Version 0.6.0 is out: [what's new](https://sniffdog.dev/changelog). Testing a fix needs a plan. To get in, ask at [sniffdog.dev/early-access](https://sniffdog.dev/early-access).
 
 The rest of this page is about the full version.
 
 ## Set it up
 
-1. Install Sniffdog with the link from your early access email.
+1. Install Sniffdog, then log in with your invite (`sniffdog login sdi_...`).
+
+   ```
+   curl -fsSL https://sniffdog.dev/install.sh | sh      # macOS, Linux
+   irm https://sniffdog.dev/install.ps1 | iex           # Windows, in PowerShell
+   ```
+
 2. In Claude Code:
 
    ```
@@ -199,8 +205,8 @@ again until it is in; the test goes on by itself.
 
 ## Plans and license
 
-The plugins in this repository are [Apache-2.0](LICENSE), and so is the [free checker](https://github.com/sniffdog-dev/SniffDog). The next version of
-the full Sniffdog will be closed source. Versions up to 0.5.0 stay Apache-2.0.
+The plugins in this repository are [Apache-2.0](LICENSE), and so is the [free checker](https://github.com/sniffdog-dev/SniffDog). The full
+Sniffdog is closed source from 0.6.0 on. Versions up to 0.5.0 stay Apache-2.0.
 
 The checker is free. Personal is $19 a month for one person. Team is $199 a month for 10 people, then $15 for each extra
-person. Both open with the new version, with a 14-day trial and no card. Details: https://sniffdog.dev/pricing
+person. Neither is on sale yet: we let people in one by one. Details: https://sniffdog.dev/pricing

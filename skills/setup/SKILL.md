@@ -7,9 +7,9 @@ allowed-tools: Bash(sniffdog doctor --plugin), Bash(sniffdog --version)
 
 Run `sniffdog doctor --plugin` and tell the person what it found.
 
-- **The command isn't found.** Sniffdog isn't installed here, and downloads are closed while the next version is finished. Tell the person, and
-  give them two options:
-  - Email hello@sniffdog.dev for early access.
+- **The command isn't found.** Sniffdog isn't installed here. Tell the person, and give them two options:
+  - Install it themselves with the command from https://github.com/sniffdog-dev/sniffdog_plugin#set-it-up, then log in with their
+    invite. Without an invite, they can ask at https://sniffdog.dev/early-access.
   - Use the free plugin in the meantime. It finds what's wrong but doesn't test fixes: `/plugin install sniffdog-check@sniffdog`.
 
   Don't look for Sniffdog anywhere else.
