@@ -21,7 +21,7 @@
     {
       "name": "sniffdog",
       "source": "./",
-      "description": "Test Claude's Kubernetes fixes on a copy of your service before you ship them. In early access.",
+      "description": "Test Claude's Kubernetes fixes on a copy of your service before you ship them. Free trial, no card.",
       "category": "devops",
       "tags": [
         "kubernetes",

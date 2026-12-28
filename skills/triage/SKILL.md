@@ -10,15 +10,17 @@ Read-only: nothing in this skill changes the cluster.
 
 $ARGUMENTS
 
-1. Call `what_died` (add the namespace if you were given one). It already has the cause, what changed before it, the
+1. Were you given a link (a Sentry issue, a Datadog alert, a pull request, a dashboard)? Call `follow_link` with it first: it
+   names the workload and what was changed just before it began.
+2. Call `what_died` (add the namespace if you were given one). It already has the cause, what changed before it, the
    last log line and whether it happened before. Nothing died? Say so, then look at `heading_for_trouble`.
    Pods that stay Pending, names that don't resolve, traffic that doesn't arrive, or several workloads failing at once:
    call `check_cluster` too. What it lists as `not_checked` is not fine, only unknown.
-2. Call `what_changed` for the hours before the first failure. A change shortly before it is the first suspect. Was it a
+3. Call `what_changed` for the hours before the first failure. A change shortly before it is the first suspect. Was it a
    rollout? `was_it_me` answers that from the metrics.
-3. For the workload that matters most, call `check_workload`: settings, metrics now and an hour ago, and what was
+4. For the workload that matters most, call `check_workload`: settings, metrics now and an hour ago, and what was
    already tried on it.
-4. Only if the cause is still open, read logs, events and the previous container's output with `kubectl`, or hand that
+5. Only if the cause is still open, read logs, events and the previous container's output with `kubectl`, or hand that
    to the `sniffdog:investigator` agent so the logs stay out of this conversation.
 
 Then tell the person:

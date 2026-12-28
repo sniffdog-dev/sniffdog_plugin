@@ -16,18 +16,18 @@ need an account. You do need [uv](https://docs.astral.sh/uv/) and git.
 
 [More about the free plugin](check/README.md)
 
-## Full Sniffdog: test the fix (early access)
+## Full Sniffdog: test the fix
 
 When Claude wants to fix something, Sniffdog tries the fix on a copy of your service first, next to an unchanged copy with the same traffic. You see
 whether it helped, and you decide if it ships.
 
-Version 0.6.0 is out: [what's new](https://sniffdog.dev/changelog). Testing a fix needs a plan. To get in, ask at [sniffdog.dev/early-access](https://sniffdog.dev/early-access).
+Version 0.7.0: [what's new](https://sniffdog.dev/changelog). [Try it free](https://sniffdog.dev/try): 5 tested fixes within 7 days, no card. After that, testing a fix needs a [plan](https://sniffdog.dev/pricing).
 
 The rest of this page is about the full version.
 
 ## Set it up
 
-1. Install Sniffdog, then log in with your invite (`sniffdog login sdi_...`).
+1. Install Sniffdog, then start your trial with `sniffdog trial you@company.com`, or log in with an invite (`sniffdog login sdi_...`).
 
    ```
    curl -fsSL https://sniffdog.dev/install.sh | sh      # macOS, Linux
