@@ -133,8 +133,8 @@ Under `block`, a command wrapped in `sniffdog try -- ...` is stopped like the co
   these are left to you.
 - Sniffdog won't copy a workload that isn't safe to copy: one with no Service, a queue worker, or one with persistent
   volumes or host ports. It tells you why. Annotate a Deployment `sniffdog.io/clone-safe=false` to forbid copying it.
-- Two pods of one service never behave quite the same, so Sniffdog looks at how much yours differ and starts as many copies
-  as it takes to tell the fix from that. On recordings of real pods, between identical pods of 23 services, about 1 in 100
+- Pods of one service always differ a little, even when they run the same thing. Sniffdog takes that into account before it
+  calls a fix proven. On recordings of real pods, between identical pods of 23 services, about 1 in 100
   tests called a change that did nothing "proven". That is not yet checked on a large set of production incidents.
 
 ## On a team
