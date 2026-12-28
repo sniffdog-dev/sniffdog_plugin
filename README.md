@@ -27,7 +27,7 @@ The rest of this page is about the full version.
 
 ## Set it up
 
-1. Install Sniffdog, then start your trial with `sniffdog trial you@company.com`, or log in with an invite (`sniffdog login sdi_...`).
+1. Install Sniffdog, then run `sniffdog login` (your first login starts the trial), or log in with an invite (`sniffdog login sdi_...`).
 
    ```
    curl -fsSL https://sniffdog.dev/install.sh | sh      # macOS, Linux
