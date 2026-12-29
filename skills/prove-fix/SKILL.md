@@ -7,8 +7,8 @@ argument-hint: "[what's wrong, e.g. checkout is OOMKilled in shop]"
 # Prove the fix before it ships
 
 A fix that looks right can still do nothing, or make things worse. Sniffdog tests it on a copy of the
-workload, next to an unchanged copy, and reports what it actually did. The copies take live traffic, and there are as many
-of each as it takes to tell the fix from chance. The deployment itself changes only after a person approves a proven fix.
+workload, next to an unchanged copy, and reports what it actually did. The copies take live traffic, next to
+unchanged ones. The deployment itself changes only after a person approves a proven fix.
 A StatefulSet, a DaemonSet or a queue worker has no safe copy: there some of its own pods get the change first, next to
 unchanged ones, once a person has agreed to that.
 
