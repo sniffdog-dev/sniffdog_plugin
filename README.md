@@ -21,7 +21,7 @@ need an account. You do need [uv](https://docs.astral.sh/uv/) and git.
 When Claude wants to fix something, Sniffdog tries the fix on a copy of your service first, next to an unchanged copy with the same traffic. You see
 whether it helped, and you decide if it ships.
 
-Version 0.7.0: [what's new](https://sniffdog.dev/changelog). [Try it free](https://sniffdog.dev/try): 5 tested fixes within 7 days, no card. After that, testing a fix needs a [plan](https://sniffdog.dev/pricing).
+Version 0.7.1: [what's new](https://sniffdog.dev/changelog). [Try it free](https://sniffdog.dev/try): 5 tested fixes within 7 days, no card. After that, testing a fix needs a [plan](https://sniffdog.dev/pricing).
 
 The rest of this page is about the full version.
 
