@@ -208,5 +208,5 @@ again until it is in; the test goes on by itself.
 The plugins in this repository are [Apache-2.0](LICENSE), and so is the [free checker](https://github.com/sniffdog-dev/SniffDog). The full
 Sniffdog is closed source from 0.6.0 on. Versions up to 0.5.0 stay Apache-2.0.
 
-The checker is free. Personal is $19 a month for one person. Team is $199 a month for 10 people, then $15 for each extra
-person. Neither is on sale yet. You can try both free first. Details: https://sniffdog.dev/pricing
+The checker is free. Personal is $19 a month for one person. Team is $199 a month for a team of any size.
+Neither is on sale yet. You can try both free first. Details: https://sniffdog.dev/pricing
